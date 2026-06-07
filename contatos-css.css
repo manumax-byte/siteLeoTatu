@@ -1,0 +1,41 @@
+
+/* contatos */
+
+h1{
+
+    font-size: 60px;
+    color: #ffb26f ;
+    
+    border: 2px solid rgb(0, 0, 0);
+    text-align: center;
+    font-family: fantasy;
+    transition-property: all;
+    transition-duration: 0.5s;
+    margin-top: 100px;
+
+}
+
+div{
+
+    background-color: rgb(255, 178, 111);
+    transition-property: all;
+    transition-duration: 0.5s;
+    width: 400px;
+    height: auto;
+    border-radius: 10%;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+     margin-top: 130px;
+    
+}
+label{
+    font-size: 20px;
+    color: black;
+    text-align: center;
+}
+
+body{
+    background-image: url('https://i.pinimg.com/1200x/49/d4/2f/49d42f2dbb4659fda0b496b324f9abd7.jpg');
+    background-size: 0dvide;
+}
